@@ -1,185 +1,300 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Reynard – Marketing Digital</title>
-  <meta name="description" content="Marketing digital para profissionais e empresas. Site estático pronto para GitHub Pages." />
-  <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
-  <link rel="stylesheet" href="/assets/css/style.css" />
-  <meta property="og:title" content="Reynard – Marketing Digital" />
-  <meta property="og:description" content="Marketing digital para profissionais e empresas. Site estático pronto para GitHub Pages." />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="/assets/img/og-default.svg" />
-  <meta name="twitter:card" content="summary_large_image" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Reynard</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23000080'/%3E%3Cpolygon fill='%23ffff33' points='8,1.2 9.7,6.1 15,6.1 10.7,9.1 12.4,14.2 8,11.1 3.6,14.2 5.3,9.1 1,6.1 6.3,6.1'/%3E%3C/svg%3E">
+  <style>
+    /* Comic Neue Bold, OFL-1.1, Craig Rozynski. Subset embedded; no network request. */
+    @font-face {
+      font-family: "Comic Neue";
+      font-style: normal;
+      font-weight: 700;
+      font-display: block;
+      src: url("data:font/woff2;base64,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") format("woff2");
+      unicode-range: U+52, U+61, U+64-65, U+6E, U+72, U+79;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      color-scheme: light;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    }
+
+    html, body { height: 100%; }
+
+    body {
+      margin: 0;
+      min-height: 100%;
+      min-height: 100dvh;
+      display: flex;
+      align-items: safe center;
+      justify-content: safe center;
+      padding:
+        max(12px, env(safe-area-inset-top))
+        max(12px, env(safe-area-inset-right))
+        max(12px, env(safe-area-inset-bottom))
+        max(12px, env(safe-area-inset-left));
+      background-color: #008080;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8' shape-rendering='crispEdges'%3E%3Crect width='8' height='8' fill='%23008080'/%3E%3Crect width='1' height='1' fill='%23005f5f'/%3E%3Crect x='4' y='4' width='1' height='1' fill='%231a9999'/%3E%3Crect x='2' y='6' width='1' height='1' fill='%23006868'/%3E%3Crect x='6' y='2' width='1' height='1' fill='%2320b0b0'/%3E%3C/svg%3E");
+      background-size: 8px 8px;
+      font-family: Tahoma, "Microsoft Sans Serif", "Liberation Sans", Arial, sans-serif;
+    }
+
+    .window {
+      width: min(600px, 100%);
+      background: #c0c0c0;
+      border: 2px solid #000;
+      box-shadow:
+        inset 1px 1px 0 #dfdfdf,
+        inset 2px 2px 0 #fff,
+        inset -1px -1px 0 #808080,
+        inset -2px -2px 0 #404040;
+      padding: 4px;
+    }
+
+    .titlebar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      height: 28px;
+      padding: 3px 4px;
+      background: linear-gradient(90deg, #000080 0%, #000080 55%, #1084d0 100%);
+      user-select: none;
+    }
+
+    .app-icon {
+      flex: none;
+      width: 16px;
+      height: 16px;
+      background: #000080;
+      border: 1px solid #fff;
+      box-shadow: inset 0 0 0 1px #000;
+      position: relative;
+    }
+
+    .app-icon::after {
+      content: "";
+      position: absolute;
+      left: 2px;
+      top: 2px;
+      width: 10px;
+      height: 10px;
+      background: #ffff33;
+      clip-path: polygon(50% 0, 62% 36%, 100% 36%, 69% 58%, 80% 100%, 50% 74%, 20% 100%, 31% 58%, 0 36%, 38% 36%);
+    }
+
+    .title {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: 0.03em;
+      text-shadow: 1px 1px 0 #000;
+      white-space: nowrap;
+    }
+
+    .controls {
+      display: flex;
+      gap: 3px;
+      flex: none;
+    }
+
+    .control {
+      width: 20px;
+      height: 18px;
+      background: #c0c0c0;
+      border: 2px solid #fff;
+      border-right-color: #404040;
+      border-bottom-color: #404040;
+      box-shadow: inset -1px -1px 0 #808080;
+      position: relative;
+    }
+
+    .min::before {
+      content: "";
+      position: absolute;
+      left: 3px;
+      right: 3px;
+      bottom: 2px;
+      height: 2px;
+      background: #000;
+    }
+
+    .max::before {
+      content: "";
+      position: absolute;
+      left: 3px;
+      top: 2px;
+      width: 10px;
+      height: 8px;
+      box-sizing: border-box;
+      background: #c0c0c0;
+      border: 1px solid #000;
+      border-top-width: 3px;
+    }
+
+    .close::before,
+    .close::after {
+      content: "";
+      position: absolute;
+      left: 7px;
+      top: 1px;
+      width: 2px;
+      height: 12px;
+      background: #000;
+    }
+
+    .close::before { transform: rotate(45deg); }
+    .close::after { transform: rotate(-45deg); }
+
+    .client { padding: 10px 8px 8px; }
+
+    .screen {
+      background-color: #000018;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Crect width='120' height='120' fill='%23000018'/%3E%3Cg fill='%23ffffff'%3E%3Ccircle cx='10' cy='16' r='1'/%3E%3Ccircle cx='46' cy='28' r='.6'/%3E%3Ccircle cx='88' cy='14' r='1.1'/%3E%3Ccircle cx='22' cy='52' r='.5'/%3E%3Ccircle cx='70' cy='48' r='.8'/%3E%3Ccircle cx='104' cy='40' r='.5'/%3E%3Ccircle cx='34' cy='90' r='1'/%3E%3Ccircle cx='96' cy='78' r='.7'/%3E%3Ccircle cx='14' cy='108' r='.5'/%3E%3Ccircle cx='60' cy='108' r='.6'/%3E%3C/g%3E%3Cg fill='%239ecbff'%3E%3Ccircle cx='78' cy='96' r='.7'/%3E%3Ccircle cx='112' cy='100' r='.4'/%3E%3Ccircle cx='28' cy='36' r='.45'/%3E%3C/g%3E%3Cpolygon fill='%23ffe566' points='58,62 60,68 66,70 60,72 58,78 56,72 50,70 56,68'/%3E%3Cpolygon fill='%23ff77cc' points='18,74 19.2,77 22.4,78 19.2,79 18,82.2 16.8,79 13.6,78 16.8,77'/%3E%3C/svg%3E");
+      background-size: 120px 120px;
+      border: 2px solid #fff;
+      border-top-color: #404040;
+      border-left-color: #404040;
+      box-shadow:
+        inset 1px 1px 0 #000,
+        inset 2px 2px 0 #808080,
+        inset -1px -1px 0 #dfdfdf;
+      padding: clamp(16px, 4vw, 26px) clamp(14px, 4vw, 28px) clamp(18px, 4.4vw, 30px);
+      text-align: center;
+    }
+
+    .rainbow {
+      height: 10px;
+      border: 2px solid #fff;
+      border-right-color: #404040;
+      border-bottom-color: #404040;
+      background: linear-gradient(
+        90deg,
+        #ff0000 0 14%,
+        #ff7f00 0 28%,
+        #ffff00 0 42%,
+        #00c800 0 57%,
+        #0066ff 0 71%,
+        #4b0082 0 85%,
+        #ff00ff 0 100%
+      );
+    }
+
+    .ornament {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: clamp(8px, 2.4vw, 16px);
+      margin: 14px 0;
+    }
+
+    .spark {
+      width: 14px;
+      height: 14px;
+      flex: none;
+      background: var(--c);
+      clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+      animation: twinkle 1.6s steps(2, end) infinite;
+      animation-delay: var(--d);
+    }
+
+    .spark:nth-child(odd) { animation-duration: 1.15s; }
+
+    h1 {
+      margin: 0 0 0.32em;
+      font-family: "Comic Neue", "Comic Sans MS", "Comic Sans", "Chalkboard SE", cursive;
+      font-weight: 700;
+      font-size: clamp(2.8rem, min(15vw, 20vh), 6rem);
+      line-height: 1;
+      letter-spacing: 0.01em;
+      color: #ffff33;
+      text-shadow:
+        0.035em 0.035em 0 #ff2d95,
+        0.07em 0.07em 0 #ff2d95,
+        0.105em 0.105em 0 #7a1fa2,
+        0.14em 0.14em 0 #7a1fa2,
+        0.175em 0.175em 0 #10107a,
+        0.21em 0.21em 0 #10107a;
+    }
+
+    h1::selection {
+      background: #000080;
+      color: #ffff33;
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.82); }
+    }
+
+    @media (max-height: 420px) {
+      body {
+        padding-top: 8px;
+        padding-bottom: 8px;
+      }
+      .client { padding: 6px; }
+      .screen { padding: 12px 18px 14px; }
+      .ornament { margin: 8px 0; }
+      .rainbow { height: 8px; }
+    }
+
+    @media (max-width: 380px) {
+      .titlebar { height: 26px; }
+      .title { font-size: 12px; }
+      .control { width: 18px; height: 16px; }
+      .close::before, .close::after { left: 6px; height: 10px; }
+      .max::before { width: 8px; height: 7px; }
+      .client { padding: 8px 6px 6px; }
+      .ornament { margin: 12px 0; }
+      .spark { width: 12px; height: 12px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .spark { animation: none; }
+    }
+  </style>
 </head>
 <body>
-
-    <header class="site-header">
-      <div class="container navbar">
-        <a class="brand" href="/index.html">REYNARD</a>
-        <nav class="nav-links" aria-label="Principal">
-          <a class="active" href="/index.html">Home</a>
-          <a  href="/sobre/index.html">Sobre</a>
-          <a  href="/blog/index.html">Blog</a>
-          <a  href="/contato/index.html">Contato</a>
-          <a href="/politica-de-privacidade/index.html">Privacidade</a>
-        </nav>
-      </div>
-    </header>
-    
-<main>
-<section class="hero">
-  <div class="container hero-grid">
-    <div>
-      <span class="eyebrow">Marketing Digital • Presença Online • Crescimento</span>
-      <h1>Marketing digital para profissionais e empresas.</h1>
-      <p>Uma base estática, elegante e leve para apresentar serviços, publicar conteúdo e levar seu site ao GitHub Pages com simplicidade.</p>
-      <div style="display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.5rem;">
-        <a class="btn btn-primary" href="/contato/index.html">Solicitar proposta</a>
-        <a class="btn btn-secondary" href="/sobre/index.html">Conheça a agência</a>
-      </div>
-      <div class="badge-list">
-        <span class="badge">Sites profissionais</span>
-        <span class="badge">Redes sociais</span>
-        <span class="badge">Conteúdo</span>
-        <span class="badge">Tráfego pago</span>
+  <main class="window">
+    <div class="titlebar">
+      <span class="app-icon" aria-hidden="true"></span>
+      <div class="title" aria-hidden="true">Reynard</div>
+      <div class="controls" aria-hidden="true">
+        <span class="control min"></span>
+        <span class="control max"></span>
+        <span class="control close"></span>
       </div>
     </div>
-    <div class="hero-card">
-      <div class="hero-visual">
-        <div>
-          <span class="eyebrow" style="background:rgba(255,255,255,.12);color:#fff;">Estrutura pronta para GitHub Pages</span>
-          <h2 style="font-size:2rem;line-height:1.15;margin:1rem 0 .6rem;">Seu site institucional com páginas internas e blog.</h2>
-          <p style="color:rgba(255,255,255,.88);margin:0;">Todos os links da home levam para páginas reais, facilitando publicação, edição e expansão futura.</p>
+    <div class="client">
+      <div class="screen">
+        <div class="rainbow" aria-hidden="true"></div>
+        <div class="ornament" aria-hidden="true">
+          <span class="spark" style="--c:#ff3355;--d:0s"></span>
+          <span class="spark" style="--c:#ffdd33;--d:.2s"></span>
+          <span class="spark" style="--c:#33ff99;--d:.45s"></span>
+          <span class="spark" style="--c:#33ccff;--d:.15s"></span>
+          <span class="spark" style="--c:#ff66ee;--d:.6s"></span>
         </div>
-        <div class="metrics">
-          <div class="metric"><strong>6+</strong><span>páginas prontas</span></div>
-          <div class="metric"><strong>100%</strong><span>HTML estático</span></div>
-          <div class="metric"><strong>SEO</strong><span>metatags básicas</span></div>
+        <h1>Reynard</h1>
+        <div class="ornament" aria-hidden="true">
+          <span class="spark" style="--c:#33ccff;--d:.3s"></span>
+          <span class="spark" style="--c:#ff66ee;--d:.05s"></span>
+          <span class="spark" style="--c:#ffdd33;--d:.5s"></span>
+          <span class="spark" style="--c:#33ff99;--d:.25s"></span>
+          <span class="spark" style="--c:#ff3355;--d:.4s"></span>
         </div>
+        <div class="rainbow" aria-hidden="true"></div>
       </div>
     </div>
-  </div>
-</section>
-
-<section>
-  <div class="container">
-    <div class="section-head">
-      <h2>Serviços</h2>
-      <p>A navegação principal e os blocos da home foram conectados a páginas reais para facilitar sua publicação imediata.</p>
-    </div>
-    <div class="grid-3">
-      <article class="feature">
-        <div class="icon">01</div>
-        <h3><a href="/sobre/index.html#sites">Desenvolvimento de Sites</a></h3>
-        <p>Sites institucionais, páginas de apresentação e estruturas pensadas para transmitir autoridade e facilitar contato.</p>
-      </article>
-      <article class="feature">
-        <div class="icon">02</div>
-        <h3><a href="/sobre/index.html#social">Gestão de Redes Sociais</a></h3>
-        <p>Planejamento de presença digital com foco em consistência, identidade e aquisição de novos clientes.</p>
-      </article>
-      <article class="feature">
-        <div class="icon">03</div>
-        <h3><a href="/sobre/index.html#trafego">Tráfego Pago e Conteúdo</a></h3>
-        <p>Campanhas e conteúdo estratégico para gerar alcance, fortalecer marca e trazer oportunidades qualificadas.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="container section-grid">
-    <div>
-      <div class="section-head compact">
-        <h2>Por que escolher a Reynard</h2>
-        <p>O site foi reorganizado para ter leitura mais natural, blocos mais equilibrados e uma navegação mais clara entre páginas institucionais e conteúdo.</p>
-      </div>
-      <article class="card lead-card">
-        <h3>Uma estrutura que não pesa</h3>
-        <p>Ao invés de concentrar muita informação em um único bloco visual, a home agora trabalha melhor a hierarquia entre título, texto e ações. Isso deixa a experiência mais leve e ajuda o visitante a entender rapidamente o que a marca oferece.</p>
-      </article>
-    </div>
-    <div class="cards-stack">
-      <article class="card info-card">
-        <h3><a href="/blog/index.html">Blog integrado</a></h3>
-        <p>Publique artigos e conteúdos institucionais em páginas próprias, mantendo a navegação conectada desde a home.</p>
-      </article>
-      <article class="card info-card">
-        <h3><a href="/contato/index.html">Contato direto</a></h3>
-        <p>E-mail, WhatsApp, formulário visual e informações de atendimento em uma página simples de encontrar.</p>
-      </article>
-      <article class="card info-card">
-        <h3><a href="/politica-de-privacidade/index.html">Base institucional</a></h3>
-        <p>Política de privacidade e termos organizados para transmitir mais segurança e completar a presença digital.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="container">
-    <div class="section-head">
-      <h2>Últimos artigos publicados</h2>
-      <p>O blog foi estruturado com artigos estáticos e página índice para que você possa crescer aos poucos.</p>
-    </div>
-    <div class="grid-3">
-      <article class="post-card">
-        <div class="post-meta">04 jan 2023 • Marketing Digital</div>
-        <h3><a href="/dicas-marketing/how-local-seo-helps-grow-your-business.html">A Importância de Ter um Site e Presença Digital</a></h3>
-        <p>Como um site bem estruturado ajuda sua marca a ser encontrada, transmitir confiança e converter melhor.</p>
-      </article>
-      <article class="post-card">
-        <div class="post-meta">04 jan 2023 • Redes Sociais</div>
-        <h3><a href="/dicas-marketing/the-importance-of-a-solid-keyword-strategy.html">Aproveitando o Poder das Redes Sociais para Atrair Novos Clientes</a></h3>
-        <p>Uma visão prática sobre conteúdo, frequência e posicionamento digital para pequenos negócios.</p>
-      </article>
-      <article class="post-card">
-        <div class="post-meta">Conteúdo institucional</div>
-        <h3><a href="/blog/index.html">Ver todos os artigos</a></h3>
-        <p>Explore o blog e descubra todos os artigos — conteúdos pensados para aprofundar ideias, trazer novos insights e expandir ainda mais o seu site.</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="container">
-    <div class="cta-box">
-      <div>
-        <h2 style="margin:0;">Coloque seu site no ar com mais facilidade</h2>
-        <p>Criamos sites rápidos, modernos e prontos para crescer com o seu negócio — com desenvolvimento eficiente, usando domínio próprio ou subdomínio: SEUNOME.com.br</p>
-      </div>
-      <a class="btn btn-secondary" style="background:#fff;color:#0f3d66;" href="/contato/index.html">Falar com a Reynard</a>
-    </div>
-  </div>
-</section>
-</main>
-
-    <footer class="site-footer">
-      <div class="container footer-grid">
-        <div>
-          <h4>Reynard</h4>
-          <p>Marketing digital para profissionais e empresas, com foco em presença digital, conteúdo, redes sociais e tráfego pago.</p>
-        </div>
-        <div>
-          <h4>Navegação</h4>
-          <p><a href="/index.html">Home</a></p>
-          <p><a href="/sobre/index.html">Sobre</a></p>
-          <p><a href="/blog/index.html">Blog</a></p>
-          <p><a href="/contato/index.html">Contato</a></p>
-        </div>
-        <div>
-          <h4>Institucional</h4>
-          <p><a href="/politica-de-privacidade/index.html">Política de Privacidade</a></p>
-          <p><a href="/termos-e-condicoes/index.html">Termos e Condições</a></p>
-          <p><a href="mailto:contato@reynard.com.br">contato@reynard.com.br</a></p>
-          <p><a href="https://dentistacamposdojordao.com.br">Dentista Campos do Jordão</a></p>
-          <p><a href="https://gabrielahelen.com.br">Dra. Gabriela Helen Dentista em Campos do Jordão</a></p>
-        </div>
-      </div>
-    </footer>
-    
+  </main>
 </body>
 </html>
